@@ -27,12 +27,12 @@ packages = ["src/quorum"]
 [dependency-groups]
 dev = [
     "asyncpg-stubs>=0.32.0",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "mypy>=2.4.1",
     "pytest>=9.2.0",
-    "pytest-asyncio>=1.4.1",
+    "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.17.3",
+    "ruff>=0.17.6",
 ]
 
 [project.scripts]
